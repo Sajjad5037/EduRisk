@@ -21,6 +21,7 @@ env/
 # Machine learning artifacts
 *.pkl
 *.joblib
+!backend/app/ml/artifacts/edurisk_logistic_regression.joblib
 *.h5
 
 # Generated data
@@ -47,3 +48,6 @@ frontend/build/
 .pytest_cache/
 .coverage
 htmlcov/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
