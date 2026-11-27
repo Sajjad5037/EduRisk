@@ -1,0 +1,55 @@
+{
+    "model_name": "EnglishPrep AI Academic Risk Model",
+    "model_version": "1.0.0",
+    "algorithm": "Logistic Regression",
+    "model_type": "Binary Classification",
+    "prediction_target": "failed",
+    "positive_class": 1,
+    "positive_class_meaning": "Failed English examination",
+    "pass_threshold": 50,
+    "training_records": 200,
+    "feature_count": 14,
+    "features": [
+        "term",
+        "exam_cycle",
+        "previous_exam_score",
+        "previous_term_average",
+        "english_test_average",
+        "class_assessment_average",
+        "assignment_average",
+        "mock_exam_score",
+        "assessment_count",
+        "attendance_percentage",
+        "absences",
+        "homework_completion_percentage",
+        "missing_assignments",
+        "recent_performance_trend"
+    ],
+    "numerical_features": [
+        "previous_exam_score",
+        "previous_term_average",
+        "english_test_average",
+        "class_assessment_average",
+        "assignment_average",
+        "mock_exam_score",
+        "assessment_count",
+        "attendance_percentage",
+        "absences",
+        "homework_completion_percentage",
+        "missing_assignments"
+    ],
+    "categorical_features": [
+        "term",
+        "exam_cycle",
+        "recent_performance_trend"
+    ],
+    "evaluation": {
+        "test_accuracy": 0.875,
+        "test_failure_precision": 0.778,
+        "test_failure_recall": 0.7,
+        "test_failure_f1": 0.737,
+        "test_roc_auc": 0.927
+    },
+    "data_source": "Synthetic student records",
+    "production_status": "Experimental - Not validated on real academy data"
+}
